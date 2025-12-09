@@ -1,6 +1,6 @@
 # Stock Market Analysis and Prediction
 
-### Author: Ansh Singh
+### Author: Ansh Soni
 - LinkedIn: [anshs-dev](https://www.linkedin.com/in/anshs-dev)
 - GitHub: [anshs-dev](https://github.com/anshs-dev)
 
